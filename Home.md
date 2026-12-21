@@ -1,6 +1,6 @@
 # Pangolin App Core
 
-The application management layer for **Pangolin Agent** and **Pangolin Desktop**. It sits between the UI and the `pangolin_agent` library, holding component registries and wiring everything together into a runnable agent runtime.
+The application management layer for **Pangolin Agent** and **Pangolin Desktop**. It sits between the UI and the `pangolin_agent` library, holding component registries and wiring everything together into a runnable agent runtime. Pangolin App Core supports adding custom Pangolin Agent components and API Providers with runtime factory functions, using the various registries.
 
 Think of it as the adult supervision for the desktop app — it doesn't do the chatting itself, but it knows which APIs, models, memory managers, skill managers, toolboxes, and guardrails are available, and the respective init/constructor params; and it assembles them into a working `AgentRuntime` when you hit "start."
 
