@@ -4,6 +4,8 @@ The application management layer for **Pangolin Agent** and **Pangolin Desktop**
 
 Think of it as the adult supervision for the desktop app — it doesn't do the chatting itself, but it knows which APIs, models, memory managers, skill managers, toolboxes, and guardrails are available, and the respective init/constructor params; and it assembles them into a working `AgentRuntime` when you hit "start."
 
+**Currently requires the repo version of Pangolin Agent**
+
 ## What it provides
 
 - **`PangolinManager`** — implements the `AppManager` protocol. Holds registries for runtime providers, memory managers, skill managers, toolboxes, guardrails, and API keys.
