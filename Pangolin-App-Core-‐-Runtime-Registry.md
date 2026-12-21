@@ -1,0 +1,19 @@
+# Pangolin App Core Runtime Registry
+
+The Runtime Registry interface holds the Pangolin Agent Provider and Runtime Factory function and the respective parameters.
+
+```python
+class RuntimeRegistry(Protocol):
+    def register_provider(self, api_name, provider_class: Provider, factory: callable):...
+
+    @property
+    def available_apis(self) -> list[str]:...
+    
+    def get_factory_args(self, api: str) -> list[tuple]: ...
+    
+    def make_runtime(self, *args, **api_kwargs) -> AgentRuntime: ...
+
+    def get_provider(self, *args):...
+
+    def get_provider_args(self, api: str):...
+```
